@@ -1,5 +1,5 @@
 [project]
-name = "data-product-hub"
+name = "iflow-mcp_armalite-data-product-hub"
 description = "Composite MCP server for data product quality assessment and AI agent integration"
 version = "0.1.0"
 readme = "README.md"
@@ -24,6 +24,7 @@ dependencies = [
 [project.scripts]
 data-product-hub = "data_product_hub.main:main"
 dph = "data_product_hub.main:main"
+iflow-mcp_armalite-data-product-hub = "data_product_hub.main:main"
 
 [project.optional-dependencies]
 dev = [
